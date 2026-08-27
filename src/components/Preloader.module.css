@@ -1,0 +1,81 @@
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--background);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.logoAbc {
+  font-size: 5rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+}
+
+.birthdaySection {
+  background: var(--card);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+  min-width: 300px;
+}
+
+.birthdaySection h3 {
+  color: var(--secondary);
+  margin-bottom: var(--spacing-4);
+  font-size: 1.25rem;
+}
+
+.birthdayCards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.bdayCard {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  text-align: left;
+}
+
+.bdayAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.bdayInfo h4 {
+  font-size: 1rem;
+  color: var(--foreground);
+}
+
+.bdayInfo p {
+  font-size: 0.875rem;
+  color: var(--card-foreground);
+}

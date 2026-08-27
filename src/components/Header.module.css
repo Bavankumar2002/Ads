@@ -1,0 +1,100 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.logoAbc {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.logoText {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--card-foreground);
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .logoText {
+    display: block;
+  }
+}
+
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: var(--spacing-6);
+}
+
+@media (min-width: 1024px) {
+  .desktopNav {
+    display: flex;
+  }
+}
+
+.navLink {
+  font-weight: 500;
+  color: var(--card-foreground);
+  transition: color 0.2s;
+}
+
+.navLink:hover {
+  color: var(--secondary);
+}
+
+.mobileToggle {
+  display: block;
+  color: var(--primary);
+}
+
+@media (min-width: 1024px) {
+  .mobileToggle {
+    display: none;
+  }
+}
+
+.mobileNav {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  right: 0;
+  background: var(--card);
+  padding: var(--spacing-4);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.mobileNavLink {
+  font-weight: 500;
+  color: var(--card-foreground);
+  padding: var(--spacing-2) 0;
+  border-bottom: 1px solid var(--border);
+}
