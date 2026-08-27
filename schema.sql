@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS `admins` (
 -- Insert default admin: admin / admin123
 -- Note: The password_hash here is for 'admin123' using bcrypt (cost 10).
 INSERT IGNORE INTO `admins` (`username`, `password_hash`) 
-VALUES ('admin', '$2b$10$EpI0740BvN/B0Vz2g48Nte9Q0N8215pC6f0Z9K.Vf7.067zTqI.lO');
+VALUES ('admin', '$2b$10$whwbBnTZtcy2aq6.IDg8b.6YB4KeMe/Bcz2RLnHx6/dxrD7zQdCvS');
 
 -- 2. Club Members Table
 CREATE TABLE IF NOT EXISTS `club_members` (
