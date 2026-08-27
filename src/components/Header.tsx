@@ -10,12 +10,12 @@ export default function Header() {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'About ABC', path: '/about' },
-    { name: 'Club Members', path: '/club-members' },
-    { name: 'Company Members', path: '/company-members' },
-    { name: 'Events', path: '/events' },
-    { name: 'Gallery', path: '/gallery' },
-    { name: 'Contact', path: '/contact' },
+    { name: 'About ABC', path: '/#about' },
+    { name: 'Club Members', path: '/#club-members' },
+    { name: 'Company Members', path: '/#company-members' },
+    { name: 'Events', path: '/#events' },
+    { name: 'Gallery', path: '/#gallery' },
+    { name: 'Contact', path: '/#contact' },
   ];
 
   return (
