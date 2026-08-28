@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import styles from './home.module.css';
 import Link from 'next/link';
-import { 
+import {
   Users, Briefcase, Calendar, BookOpen, Star, Building, ArrowRight, ShieldCheck,
   Target, Eye, Award, Sparkles, MapPin, Mail, Phone, ExternalLink, Image as ImageIcon,
   CheckCircle2, ChevronRight, Filter, Search, Clock, Camera, X
@@ -230,8 +230,8 @@ export default function Home() {
   ];
 
   // Filtering Logic
-  const filteredClubMembers = activeMemberCategory === 'All' 
-    ? clubMembersData 
+  const filteredClubMembers = activeMemberCategory === 'All'
+    ? clubMembersData
     : clubMembersData.filter(m => m.category === activeMemberCategory);
 
   const filteredCompanyMembers = activeCompanyCategory === 'All'
@@ -258,7 +258,7 @@ export default function Home() {
               Tamil Nadu's Premier Advertising Network
             </div>
             <h1 className={styles.heroTitle}>
-              Connect, Grow, and <br/>
+              Connect, Grow, and <br />
               Lead in <span className={styles.highlight}>Advertising</span>
             </h1>
             <p className={styles.heroSubtitle}>
@@ -276,7 +276,7 @@ export default function Home() {
               </a>
             </div>
           </div>
-          
+
           <div className={`${styles.heroVisual} animate-fade-in-up animate-delay-200`}>
             <div className={styles.abstractShape1}></div>
             <div className={styles.abstractShape2}></div>
@@ -290,7 +290,7 @@ export default function Home() {
                   <div className={styles.cardSubtitle}>Active Advertising Pros</div>
                 </div>
               </div>
-              
+
               <div className={`glass-card ${styles.glassCardFloating2}`}>
                 <div className={styles.iconBox}>
                   <Building size={24} />
@@ -450,7 +450,7 @@ export default function Home() {
                 <div className={styles.memberRole}>{member.designation}</div>
                 <div className={styles.memberCompany}>{member.company_name}</div>
                 <span className={styles.categoryTag}>{member.category}</span>
-                
+
                 <div className={styles.memberActions}>
                   {member.email && (
                     <a href={`mailto:${member.email}`} className={styles.socialIconBtn} title="Send Email">
@@ -577,7 +577,7 @@ export default function Home() {
                   </div>
                   <span className={styles.eventCategoryTag}>{evt.category}</span>
                 </div>
-                
+
                 <div className={styles.eventContent}>
                   <h3 className={styles.eventTitle}>{evt.title}</h3>
                   <div className={styles.eventMetaItem}>
@@ -635,8 +635,8 @@ export default function Home() {
           {/* Gallery Images Grid */}
           <div className={styles.galleryGrid}>
             {filteredGallery.map((item) => (
-              <div 
-                key={item.id} 
+              <div
+                key={item.id}
                 className={styles.galleryCard}
                 onClick={() => setSelectedGalleryImage(item)}
               >
@@ -667,9 +667,9 @@ export default function Home() {
             <button className={styles.lightboxClose} onClick={() => setSelectedGalleryImage(null)}>
               <X size={20} />
             </button>
-            <img 
-              src={selectedGalleryImage.url} 
-              alt={selectedGalleryImage.title} 
+            <img
+              src={selectedGalleryImage.url}
+              alt={selectedGalleryImage.title}
               style={{ width: '100%', maxHeight: '600px', objectFit: 'cover' }}
             />
             <div style={{ padding: '20px' }}>
