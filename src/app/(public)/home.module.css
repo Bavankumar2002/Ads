@@ -24,7 +24,7 @@
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: 
+  background:
     radial-gradient(circle at 15% 50%, rgba(0, 123, 255, 0.08), transparent 25%),
     radial-gradient(circle at 85% 30%, rgba(15, 76, 129, 0.08), transparent 25%);
   pointer-events: none;
@@ -144,7 +144,8 @@
   }
 }
 
-.abstractShape1, .abstractShape2 {
+.abstractShape1,
+.abstractShape2 {
   position: absolute;
   border-radius: 50%;
   filter: blur(60px);
@@ -372,7 +373,10 @@
 .stats::before {
   content: '';
   position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   background-image: radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px);
   background-size: 28px 28px;
   opacity: 0.6;
@@ -958,7 +962,8 @@
   color: var(--foreground);
 }
 
-.formInput, .formTextarea {
+.formInput,
+.formTextarea {
   padding: 12px 16px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
@@ -969,7 +974,8 @@
   transition: all 0.3s ease;
 }
 
-.formInput:focus, .formTextarea:focus {
+.formInput:focus,
+.formTextarea:focus {
   outline: none;
   border-color: var(--secondary);
   box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
@@ -983,17 +989,39 @@
 
 /* Keyframes */
 @keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-15px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
 }
 
 @keyframes gradientPan {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
 }
 
 @keyframes pulse-slow {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.8; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
 }
